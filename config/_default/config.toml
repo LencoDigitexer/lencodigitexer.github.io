@@ -1,7 +1,7 @@
 # Change baseurl before deploy
-baseurl      = "https://lencodigitexer.ru/"
-languageCode = "ru-RU"
-title = "Личный блог | LencoDigitexer"
+baseurl = "https://lencodigitexer.ru/"
+locale  = "ru-RU"
+title   = "Личный блог | LencoDigitexer"
 
 # Theme i18n support
 # See all available values at https://github.com/CaiJimmy/hugo-theme-stack/tree/master/i18n
